@@ -1,0 +1,11 @@
+Title: Final Project Report - Intelligent Systems
+Author: Ana Lopez; Carlos Rivera
+Institution: Central University
+Course: AI Workflow Engineering
+Date: 2025-10-11
+Professor: Dr. Lucia Ortiz
+Grade: 95
+
+Abstract:
+This report describes the design of an agentic workflow to analyze administrative and academic files.
+

@@ -1,0 +1,2 @@
+This is intentionally an unsupported file type.
+Use it to trigger controlled status="error" for the demo.

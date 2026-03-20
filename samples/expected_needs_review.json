@@ -1,0 +1,38 @@
+{
+  "status": "needs_review",
+  "document_type": "academic_document",
+  "summary": "The document appears to be academic_document, but key fields are missing: institution, document_date.",
+  "extracted_data": {
+    "title": "AI Midterm Report",
+    "authors": [
+      "Juan Soto"
+    ],
+    "classification_confidence": 0.58
+  },
+  "warnings": [
+    "document_date does not match recognized date formats."
+  ],
+  "needs_clarification": true,
+  "clarifying_questions": [
+    "Which institution issued this document?",
+    "What is the official issue date of this document?"
+  ],
+  "tool_trace": [
+    {
+      "tool": "extract_document_content",
+      "reason": "Extract textual content from input file.",
+      "success": true
+    },
+    {
+      "tool": "validate_document_fields",
+      "reason": "Validate required fields and consistency rules.",
+      "success": false
+    },
+    {
+      "tool": "generate_clarifying_questions",
+      "reason": "Missing required fields for the detected document type.",
+      "success": true
+    }
+  ]
+}
+

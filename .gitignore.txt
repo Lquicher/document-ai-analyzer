@@ -1,0 +1,26 @@
+# Frontend
+frontend/node_modules/
+dist/
+build/
+
+# Backend
+backend/.venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Variables de entorno
+.env
+frontend/.env
+backend/.env
+
+# Archivos del sistema/editor
+.DS_Store
+Thumbs.db
+
+# VS Code opcional
+.vscode/
+
+# Uploads temporales
+backend/uploads/*
+!backend/uploads/.gitkeep

@@ -1,0 +1,10 @@
+Subject: Access issue with enrollment platform
+Requester: Marco Perez
+Department: Student Services
+Date: 2026-01-17
+Ticket: SUP-33218
+Priority: High
+
+Description:
+The user cannot complete class enrollment because the platform rejects valid credentials.
+

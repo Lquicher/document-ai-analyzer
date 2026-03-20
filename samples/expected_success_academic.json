@@ -1,0 +1,35 @@
+{
+  "status": "success",
+  "document_type": "academic_document",
+  "summary": "Successfully analyzed as academic_document with 7 extracted fields.",
+  "extracted_data": {
+    "title": "Final Project Report - Intelligent Systems",
+    "authors": [
+      "Ana Lopez",
+      "Carlos Rivera"
+    ],
+    "institution": "Central University",
+    "document_date": "2025-10-11",
+    "dates_found": [
+      "2025-10-11"
+    ],
+    "grade": "95",
+    "classification_confidence": 0.74
+  },
+  "warnings": [],
+  "needs_clarification": false,
+  "clarifying_questions": [],
+  "tool_trace": [
+    {
+      "tool": "extract_document_content",
+      "reason": "Extract textual content from input file.",
+      "success": true
+    },
+    {
+      "tool": "validate_document_fields",
+      "reason": "Validate required fields and consistency rules.",
+      "success": true
+    }
+  ]
+}
+
